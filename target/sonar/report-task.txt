@@ -1,0 +1,6 @@
+projectKey=java-apex-sonarcubetestcasesrepo-7b791ec0
+serverUrl=http://localhost:9000
+serverVersion=26.6.0.123539
+dashboardUrl=http://localhost:9000/dashboard?id=java-apex-sonarcubetestcasesrepo-7b791ec0
+ceTaskId=5717dd0a-795e-40a7-8360-588ed8742f8c
+ceTaskUrl=http://localhost:9000/api/ce/task?id=5717dd0a-795e-40a7-8360-588ed8742f8c
